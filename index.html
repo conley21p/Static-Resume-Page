@@ -4,12 +4,12 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Conley Price — AI Product Engineer | Culture & Belonging Tools</title>
+    <title>Conley Price — Full Stack Software Engineer | ConductorAI</title>
     <base href="/" />
     <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
     <link rel="stylesheet" href="css/app.css" />
     <link rel="stylesheet" href="css/resume.css" />
-    <link rel="icon" type="image/x-icon" href="https://www.chainguard.dev/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="favicon.png" />
     <link href="AndurilResume.styles.css" rel="stylesheet" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -30,7 +30,52 @@
         <a class="dismiss">🗙</a>
     </div>
     
-    <!-- Tailored Resume Content for Chainguard Application -->
+    <!-- Toggle Button -->
+    <div class="export-buttons">
+        <button id="toggle-view" class="btn btn-primary" onclick="toggleView()">View Cover Letter</button>
+    </div>
+
+    <!-- Cover Letter Content for ConductorAI Application -->
+    <div id="cover-letter-content" style="display: none;">
+        <div class="resume-container container">
+            <header class="cover-letter-header text-center">
+                <h1 class="mb-2">Conley Price</h1>
+                <div class="position-info">
+                    Full Stack Software Engineer at ConductorAI
+                </div>
+                <div class="contact-info mt-2">
+                    <a href="mailto:cjp6810@gmail.com">cjp6810@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/conleyprice" target="_blank" rel="noopener">linkedin.com/in/conleyprice</a>
+                    <a href="https://github.com/conley21p" target="_blank" rel="noopener">github.com/conley21p</a>
+                </div>
+            </header>
+
+            <div class="cover-letter-body">
+                <div class="letter-content">
+                    <p class="date">Nov 14th, 2025</p>
+
+                    <p>Dear ConductorAI Hiring Team,</p>
+                    
+                    <p><strong>Subject: Application for Full Stack Software Engineer – Leveraging Agentic AI for Mission-Critical Compliance</strong></p>
+
+                    <p>ConductorAI's mission to fundamentally improve the efficiency of the U.S. Government by automating and accelerating critical approval and review processes directly, stood out to me as it was the same vision I had that drove the conversations to create the GenAI/ML Software Developer role at Fast Enterprises.</p>
+
+                    <p>As a GenAI/ML Software Developer, I have recently developed internal platforms for deploying and running ONNX GenAI models. This internal platform is designed to allow our field engineers to create custom AI agents for our customers to automate complex business workflows. The platform enables us to run open-source models locally, with tool use and autonomous decision-making capabilities. This experience perfectly aligns with the function of ConductorAI's platform, which atomizes policy statements into AI-enabled agents, rules, and workflow steps to orchestrate document review and approvals. Developing an in-house C# GenAI model framework for our large-scale software application proves my ability to comprehend and implement complex technical solutions within regulated environments.</p>
+
+                    <p>My commitment to staying current with state-of-the-art technology stems from a deep passion for innovation and continuous learning. While serving as a Software Implementation Consultant, I actively advocated for Generative AI solutions, which ultimately led to the creation and my assignment to the new headquarters position of GenAI/ML Developer at Fast Enterprises. Beyond my professional work, I actively pursue learning through reading, researching the journeys of early successful founders, and undertaking personal development projects—from programming a custom quadcopter flight controller to full-stack developing a mobile application. These experiences have not only sharpened my technical skills but also reinforced my belief that the best solutions emerge from a genuine curiosity about how things work and a commitment to pushing boundaries. My diverse technical background—spanning embedded systems, full-stack development, enterprise software, and now GenAI/ML—combined with a generalist mindset and proven ability to learn new technologies on the job, positions me well to contribute effectively to ConductorAI's mission. I would welcome the opportunity to discuss my background further and share more about my passion for learning and collaborating with talented people.</p>
+                    
+                    <p>My personality of being an ambitious hard worker and people person would allow me to contribute to ConductorAI's team! I take a lot of pride in being a bar raiser and culture builder, and promise to bring that same energy to ConductorAI.</p>
+
+                    <p class="closing">
+                        I look forward to further discussions with the ConductorAI team!<br><br>
+                        Best regards,<br>
+                        <strong>Conley Price</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Tailored Resume Content for ConductorAI Application -->
     <div id="resume-content">
         <div class="resume-container container">
             <header class="text-center">
@@ -43,10 +88,13 @@
             </header>
 
             <section>
-                <h3>Summary</h3>
-                <p class="experience-summary">
-                    GenAI/ML Software Developer with 4+ years. Experience developing Generative AI Enterprise Framework and Implementing Generative AI Solutions. Demonstrated leadership, leading an Implementation Consultant upgrading the Illinois department of revenue, tax management software application.
-                </p>
+                <h3>Key Projects</h3>
+                <ul class="project-list">
+                    <li><strong>IDOR Tax Management System Project</strong> Managed complexity over 2 years working on the FAST IL Tax project, upgrading the Illinois Department of Revenue's state-wide tax management system and mission-critical financial and revenue accounting subsystems. This demonstrates familiarity with complex government regulations and critical financial systems.</li>
+                    <li><strong>ONNX GenAI Agent Platform</strong> Developed internal platform for deploying and running Onnxruntime GenAI models, designed to allow field developers to create custom AI agents for customers, mirroring the deployment of model-agnostic LLM agents within the Conduit platform.</li>
+                    <li><strong>Full Stack Mobile App Development</strong> Developmented mutliple iteration of a Mobile Application and Database. The Application is a Peer-To-Peer marketplace for Independent Transportation hauler to connect with customer. Removing the transportation broker from taking large profit cuts and putting the money back in the hands of the independent transporters</li>
+                    <li><strong>Quadcopter Flight Controller</strong> Developed flight controller software for custom-built quadcopter using Arduino, demonstrating expertise in embedded systems, control theory, and potentially relevant for edge deployment scenarios used by ConductorAI.</li>
+                </ul>
             </section>
 
             <section>
@@ -55,8 +103,9 @@
                     <h4>GenAI/ML Software Developer</h4>
                     <h5>Fast Enterprises • July 2024 – Present</h5>
                     <ul>
-                        <li>Developed internal framework for running ONNX GenAI models, enabling efficient deployment and inference of ONNX GenAI models across production environments.</li>
-                        <li>Developed agentic AI framework with multi-step reasoning, tool use, and autonomous decision-making capabilities to automate complex business workflows.</li>
+                        <li>Architected and implemented a cutting-edge agentic AI framework with multi-step reasoning, tool use, and autonomous decision-making capabilities to automate complex business workflows, directly aligning with ConductorAI's use of AI agents for approvals.</li>
+                        <li>Designed and built internal platform for deploying and running ONNX GenAI models, enabling efficient, containerized deployment and inference of State-of-the-Art (SOTA) AI models across production environments.</li>
+                        <li>Developed internal platform for deploying and running ONNX LLM based Text to Speech models, demonstrating expertise in varied large language model applications and deployment strategies.</li>
                     </ul>
                 </div>
 
@@ -65,40 +114,26 @@
                 <div class="experience-item">
                     <h4>Software Engineer Consultant</h4>
                     <h5>Fast Enterprises • October 2023 – July 2024</h5>
-                    <p class="experience-summary">
-                        In this role, I demonstrated the ability to thrive in high-pressure environments, consistently meeting tight deadlines while working directly with clients to understand and solve their most critical problems. My experience collaborating with both technical and non-technical stakeholders to deliver complex solutions showcases my ability to understand customer needs and implement data-driven solutions. Leading team meetings, delivering technical presentations, and spearheading a mentorship program honed my ability to communicate effectively across all levels of an organization.
-                    </p>
                     <ul>
-                        <li>Led complex financial subsystem upgrade for Illinois Department of Revenue, implementing mission-critical payment and revenue accounting processes</li>
-                        <li>Initiated and led a mentorship program for 32 engineers, demonstrating leadership and team-building capabilities</li>
-                        <li>Delivered successful proof-of-concept presentations and technical demonstrations to clients</li>
-                        <li>Specialized in high-performance distributed systems and real-time data processing</li>
+                        <li>Led complex financial subsystem upgrade for the Illinois Department of Revenue (IDOR), implementing mission-critical payment and revenue accounting processes within a state-wide tax management system (the FAST IL Tax project).</li>
+                        <li>Collaborated directly with both technical and non-technical government stakeholders to understand customer needs, deliver complex solutions, and lead product efforts through technical presentations and team meetings.</li>
+                        <li>Demonstrated ability to thrive in a high-pressure, mission-critical environment, consistently meeting tight deadlines while working directly with clients.</li>
+                        <li>Initiated and led a mentorship program for 32 engineers, showcasing leadership, team-building capabilities, and a proactive mindset necessary for an early-stage company.</li>
                     </ul>
                 </div>
 
                 <hr class="experience-separator" />
 
                 <div class="experience-item">
-                    <h4>Software Developer</h4>
+                    <h4>Full Stack Development</h4>
                     <h5>Levi, Ray & Shoup (LRS) • 2020 – 2023</h5>
                     <h6>C & TypeScript Full Stack Development</h6>
                     <ul>
-                        <li>Developed and maintained enterprise document management and output solutions for Fortune 500 clients.</li>
-                        <li>Built custom integrations and automation workflows to streamline document processing and distribution.</li>
-                        <li>Collaborated with cross-functional teams to deliver scalable software solutions meeting client requirements.</li>
-                        <li>Provided technical support and troubleshooting for production systems, ensuring high availability and performance.</li>
+                        <li>Executed C & TypeScript Full Stack Development of enterprise document management and output solutions for Fortune 500 clients, validating proficiency in required technologies.</li>
+                        <li>Built custom integrations and automation workflows to streamline document processing and distribution, providing experience in document-centric workflows relevant to ConductorAI's platform.</li>
+                        <li>Collaborated with cross-functional teams to deliver scalable software solutions, ensuring high availability and performance of production systems.</li>
                     </ul>
                 </div>
-            </section>
-
-            <section>
-                <h3>Key Projects</h3>
-                <ul class="project-list">
-                    <li><strong>ONNX GenAI Agent Framework</strong> (Python, C++, ONNX Runtime) — built internal framework for deploying and running Onnxruntime GenAI models; This platform is designed to allow our field developer to create customer agent for our customers.</li>
-                    <li><strong>Mentorship Program</strong> — Led a mentorship program for 32 engineers, demonstrating leadership and team-building capabilities. This program was then adopted by the company and expanded as a company-wide initiative.</li>
-                    <li><strong>Backend Infrastructure</strong> (Go, PostgreSQL) — designed and built entire backend infrastructure using Go and PostgreSQL. Implemented robust database schema design, RESTful API endpoints, and real-time data processing capabilities</li>
-                    <li><strong>Quadcopter Flight Controller</strong> (Arduino, C++) — Developed flight controller software for custom-built quadcopter using Arduino, demonstrating expertise in embedded systems and control theory</li>
-                </ul>
             </section>
 
             <section>
@@ -118,6 +153,7 @@
             </section>
         </div>
     </div>
+
 
     <script src="_framework/blazor.webassembly.js"></script>
     <script>
@@ -146,6 +182,13 @@
                 const isCoverLetter = content.id === 'cover-letter-content';
                 const fileName = isCoverLetter ? 'Conley_Price_Cover_Letter.pdf' : 'Conley_Price_Resume.pdf';
 
+                // Clear any text selection
+                if (window.getSelection) {
+                    window.getSelection().removeAllRanges();
+                } else if (document.selection) {
+                    document.selection.empty();
+                }
+
                 // Hide export buttons before capture
                 const exportButtons = document.querySelector('.export-buttons');
                 if (exportButtons) exportButtons.style.display = 'none';
@@ -154,16 +197,22 @@
                 const header = content.querySelector('header');
                 const originalBackground = header ? header.style.background : '';
                 if (header) {
-                    header.style.background = '#6B46C1';
+                    header.style.background = '#1972bc';
                 }
+
+                // Wait for any transitions to complete
+                await new Promise(resolve => setTimeout(resolve, 100));
 
                 // Create canvas with higher resolution
                 const canvas = await html2canvas(content, {
                     scale: 2,
                     useCORS: true,
                     logging: false,
-                    backgroundColor: '#f8f9fa',
-                    allowTaint: true
+                    backgroundColor: '#ffffff',
+                    allowTaint: true,
+                    ignoreElements: (element) => {
+                        return element.classList && element.classList.contains('export-buttons');
+                    }
                 });
 
                 // Restore original gradient
@@ -230,6 +279,13 @@
                 const isCoverLetter = content.id === 'cover-letter-content';
                 const fileName = isCoverLetter ? 'Conley_Price_Cover_Letter.png' : 'Conley_Price_Resume.png';
 
+                // Clear any text selection
+                if (window.getSelection) {
+                    window.getSelection().removeAllRanges();
+                } else if (document.selection) {
+                    document.selection.empty();
+                }
+
                 // Hide export buttons before capture
                 const exportButtons = document.querySelector('.export-buttons');
                 if (exportButtons) exportButtons.style.display = 'none';
@@ -238,15 +294,21 @@
                 const header = content.querySelector('header');
                 const originalBackground = header ? header.style.background : '';
                 if (header) {
-                    header.style.background = '#6B46C1';
+                    header.style.background = '#1972bc';
                 }
+
+                // Wait for any transitions to complete
+                await new Promise(resolve => setTimeout(resolve, 100));
 
                 const canvas = await html2canvas(content, {
                     scale: 2,
                     useCORS: true,
                     logging: false,
-                    backgroundColor: '#f8f9fa',
-                    allowTaint: true
+                    backgroundColor: '#ffffff',
+                    allowTaint: true,
+                    ignoreElements: (element) => {
+                        return element.classList && element.classList.contains('export-buttons');
+                    }
                 });
 
                 // Restore original gradient
@@ -267,10 +329,10 @@
             }
         };
 
-        window.toggleView = function () {
-            const resumeContent = document.querySelector('#resume-content');
-            const coverLetterContent = document.querySelector('#cover-letter-content');
-            const toggleButton = document.querySelector('#toggle-view');
+        function toggleView() {
+            const resumeContent = document.getElementById('resume-content');
+            const coverLetterContent = document.getElementById('cover-letter-content');
+            const toggleButton = document.getElementById('toggle-view');
             
             if (resumeContent.style.display === 'none') {
                 // Show resume, hide cover letter
@@ -283,7 +345,9 @@
                 coverLetterContent.style.display = 'block';
                 toggleButton.textContent = 'View Resume';
             }
-        };
+        }
+        
+        window.toggleView = toggleView;
     </script>
 </body>
 

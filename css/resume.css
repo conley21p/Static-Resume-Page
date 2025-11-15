@@ -10,7 +10,7 @@
 header {
     margin-bottom: 3rem;
     padding: 2rem;
-    background: linear-gradient(135deg, #6B46C1 0%, #3B82F6 100%);
+    background: linear-gradient(135deg, #1972bc 0%, #0f4a75 100%);
     color: #ffffff;
 }
 
@@ -25,19 +25,19 @@ header {
 
 .contact-info a:hover {
     background-color: #ffffff;
-    color: #6B46C1;
+    color: #1972bc;
 }
 
 section {
     margin-bottom: 2.5rem;
     padding: 2rem;
-    border: 2px solid #6B46C1;
+    border: 2px solid #1972bc;
     border-radius: 8px;
     background-color: #ffffff;
 }
 
 h3 {
-    color: #6B46C1;
+    color: #1972bc;
     margin-bottom: 1.5rem;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -58,7 +58,7 @@ h3 {
 }
 
 .experience-item h5 {
-    color: #3B82F6;
+    color: #0f4a75;
     margin-bottom: 0.5rem;
     font-weight: 600;
 }
@@ -77,7 +77,7 @@ h3 {
     line-height: 1.6;
     color: #2d3748;
     text-align: justify;
-    border-left: 4px solid #6B46C1;
+    border-left: 4px solid #1972bc;
     padding-left: 1rem;
     margin: 1rem 0;
 }
@@ -92,7 +92,7 @@ h3 {
 }
 
 .border-bottom {
-    border-bottom: 3px solid #6B46C1 !important;
+    border-bottom: 3px solid #1972bc !important;
 }
 
 .row > div {
@@ -127,32 +127,32 @@ body {
     z-index: 1000;
     background-color: rgba(255, 255, 255, 0.95);
     padding: 10px;
-    border: 2px solid #6B46C1;
+    border: 2px solid #1972bc;
     border-radius: 8px;
     display: flex;
     gap: 10px;
-    box-shadow: 0 4px 12px rgba(107, 70, 193, 0.2);
+    box-shadow: 0 4px 12px rgba(25, 114, 188, 0.2);
 }
 
 .export-buttons button {
     transition: all 0.3s ease;
     white-space: nowrap;
     background-color: #ffffff;
-    color: #6B46C1;
-    border: 2px solid #6B46C1;
+    color: #1972bc;
+    border: 2px solid #1972bc;
     font-weight: 600;
 }
 
 .export-buttons button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 2px 5px rgba(107, 70, 193, 0.3);
-    background-color: #6B46C1;
+    box-shadow: 0 2px 5px rgba(25, 114, 188, 0.3);
+    background-color: #1972bc;
     color: #ffffff;
 }
 
 .cover-letter-body {
     padding: 2rem;
-    border: 2px solid #6B46C1;
+    border: 2px solid #1972bc;
     border-radius: 8px;
     margin-bottom: 2.5rem;
     background-color: #ffffff;
@@ -179,7 +179,7 @@ body {
 .cover-letter-header {
     margin-bottom: 2rem;
     padding: 1.5rem;
-    background: linear-gradient(135deg, #6B46C1 0%, #3B82F6 100%);
+    background: linear-gradient(135deg, #1972bc 0%, #0f4a75 100%);
     color: #ffffff;
 }
 
@@ -201,7 +201,7 @@ body {
 
 .cover-letter-header .contact-info a:hover {
     background-color: #ffffff;
-    color: #6B46C1;
+    color: #1972bc;
 }
 
 .contact-info {
@@ -245,7 +245,7 @@ body {
 .experience-separator {
     margin: 3rem 0 0 0;
     border: none;
-    border-top: 2px solid #6B46C1;
+    border-top: 2px solid #1972bc;
     opacity: 0.3;
     width: 100%;
 }
@@ -259,5 +259,5 @@ body {
 }
 
 .education-item strong {
-    color: #6B46C1;
+    color: #1972bc;
 } 
