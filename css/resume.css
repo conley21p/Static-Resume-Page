@@ -13,7 +13,7 @@ header {
     padding: 0;
     background: transparent;
     color: #1a1a1a;
-    border-bottom: 1px solid #b93815;
+    border-bottom: 1px solid #f97316;
     padding-bottom: 2rem;
 }
 
@@ -45,7 +45,7 @@ header h1 {
 }
 
 .contact-info a:hover {
-    color: #b93815;
+    color: #f97316;
     background-color: transparent;
 }
 
@@ -64,7 +64,7 @@ h3 {
     letter-spacing: -0.01em;
     font-weight: 600;
     font-size: 1.5rem;
-    border-bottom: 2px solid #b93815;
+    border-bottom: 2px solid #f97316;
     padding-bottom: 0.75rem;
 }
 
@@ -76,7 +76,7 @@ h3 {
 }
 
 .experience-item h4 {
-    color: #b93815;
+    color: #f97316;
     margin-bottom: 0.25rem;
     font-weight: 600;
     font-size: 1.15rem;
@@ -109,7 +109,7 @@ h3 {
 }
 
 .experience-item li::marker {
-    color: #b93815;
+    color: #f97316;
 }
 
 .experience-summary {
@@ -117,7 +117,7 @@ h3 {
     line-height: 1.7;
     color: #4a4a4a;
     text-align: left;
-    border-left: 3px solid #b93815;
+    border-left: 3px solid #f97316;
     padding-left: 1.25rem;
     margin: 1rem 0 1.5rem 0;
 }
@@ -132,7 +132,7 @@ h3 {
 }
 
 .border-bottom {
-    border-bottom: 3px solid #b93815 !important;
+    border-bottom: 3px solid #f97316 !important;
 }
 
 .row > div {
@@ -177,9 +177,9 @@ body {
 .export-buttons button {
     transition: all 0.2s ease;
     white-space: nowrap;
-    background-color: #b93815;
+    background-color: #f97316;
     color: #ffffff;
-    border: 1px solid #b93815;
+    border: 1px solid #f97316;
     font-weight: 500;
     padding: 8px 16px;
     border-radius: 4px;
@@ -188,8 +188,8 @@ body {
 }
 
 .export-buttons button:hover {
-    background-color: #9a2f12;
-    border-color: #9a2f12;
+    background-color: #c2410c;
+    border-color: #c2410c;
     transform: none;
     box-shadow: none;
 }
@@ -222,7 +222,7 @@ body {
     font-size: 1.5rem;
     font-weight: 600;
     margin-bottom: 1.5rem;
-    border-bottom: 2px solid #b93815;
+    border-bottom: 2px solid #f97316;
     padding-bottom: 0.75rem;
 }
 
@@ -284,7 +284,7 @@ body {
 .experience-separator {
     margin: 2.5rem 0;
     border: none;
-    border-top: 2px solid #b93815;
+    border-top: 2px solid #f97316;
     opacity: 0.3;
     width: 100%;
 }
@@ -300,11 +300,11 @@ body {
 }
 
 .project-list li::marker {
-    color: #b93815;
+    color: #f97316;
 }
 
 .project-list li strong {
-    color: #b93815;
+    color: #f97316;
     font-weight: 600;
 }
 
@@ -313,7 +313,7 @@ body {
 }
 
 .education-item h4 {
-    color: #b93815;
+    color: #f97316;
     font-weight: 600;
     margin-bottom: 0.25rem;
 }
@@ -341,10 +341,10 @@ body {
 }
 
 .education-item li::marker {
-    color: #b93815;
+    color: #f97316;
 }
 
 .education-item strong {
-    color: #b93815;
+    color: #f97316;
     font-weight: 600;
 } 
