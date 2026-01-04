@@ -30,6 +30,11 @@
         <a class="dismiss">🗙</a>
     </div>
     
+    <!-- Toggle Button -->
+    <div style="position: fixed; top: 20px; right: 20px; z-index: 1000;">
+        <button id="toggle-view" onclick="toggleView()" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6B46C1; color: white; border: none; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">View Cover Letter</button>
+    </div>
+    
     <!-- Tailored Resume Content for Chainguard Application -->
     <div id="resume-content">
         <div class="resume-container container">
@@ -43,21 +48,24 @@
             </header>
 
             <section>
-                <h3>Summary</h3>
-                <p class="experience-summary">
-                    GenAI/ML Software Developer with 4+ years. Experience developing Generative AI Enterprise Framework and Implementing Generative AI Solutions. Demonstrated leadership, leading an Implementation Consultant upgrading the Illinois department of revenue, tax management software application.
-                </p>
-            </section>
-
-            <section>
                 <h3>Experience</h3>
                 <div class="experience-item">
                     <h4>GenAI/ML Software Developer</h4>
                     <h5>Fast Enterprises • July 2024 – Present</h5>
+                    <p class="experience-summary">
+                        Leading design and development of Generative AI support in FAST Enterprises COTS base enterprise scale software application product.
+                    </p>
+                    <p><strong>Generative AI Large Language Models:</strong></p>
                     <ul>
-                        <li>Developed internal framework for running ONNX GenAI models, enabling efficient deployment and inference of ONNX GenAI models across production environments.</li>
-                        <li>Developed agentic AI framework with multi-step reasoning, tool use, and autonomous decision-making capabilities to automate complex business workflows.</li>
+                        <li>Developed platform to load, run and manage open sourced models with ONNX Runtime GenAI. This platform supports internal system and external (via MCP) tool calling.</li>
+                        <li>Developed framework for rapid and visible development of agents and prompts to provide human-in-the-loop automation for business processes.</li>
+                        <li>Developed solution to audit all use of LLM service. Ability to view all queries made to the LLM service along with metadata, at a user specified level of granularity.</li>
+                        <li>Manage GPU accelerated servers for demo and corporate test environments. Corporate test environment supports 12 NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs.</li>
+                        <li>Enabled Support for managing deployed Generative AI model version and variations.</li>
                     </ul>
+                    <p><strong>Text-to-Speech Models:</strong> Developed platform to load, run and manage Chatterbox-Text-To-Speech-Multilingual one shot model with ONNX Runtime. Converted the official Chatterbox TTS Python library to C#, for this model to run natively in our product.</p>
+                    <p>Provide New Feature Documentation for the LLM service and the agentic framework. Very important part of my role as this features have to be implemented by our forward deployed engineers and they rely on this documentation to understand how to use the features.</p>
+                    <p>Agile development methodology with Kanban board for project management.</p>
                 </div>
 
                 <hr class="experience-separator" />
@@ -65,28 +73,26 @@
                 <div class="experience-item">
                     <h4>Software Engineer Consultant</h4>
                     <h5>Fast Enterprises • October 2023 – July 2024</h5>
-                    <p class="experience-summary">
-                        In this role, I demonstrated the ability to thrive in high-pressure environments, consistently meeting tight deadlines while working directly with clients to understand and solve their most critical problems. My experience collaborating with both technical and non-technical stakeholders to deliver complex solutions showcases my ability to understand customer needs and implement data-driven solutions. Leading team meetings, delivering technical presentations, and spearheading a mentorship program honed my ability to communicate effectively across all levels of an organization.
-                    </p>
                     <ul>
-                        <li>Led complex financial subsystem upgrade for Illinois Department of Revenue, implementing mission-critical payment and revenue accounting processes</li>
-                        <li>Initiated and led a mentorship program for 32 engineers, demonstrating leadership and team-building capabilities</li>
-                        <li>Delivered successful proof-of-concept presentations and technical demonstrations to clients</li>
-                        <li>Specialized in high-performance distributed systems and real-time data processing</li>
+                        <li>Led financial subsystem upgrade for the Illinois Department of Revenue (IDOR), implementing payment and revenue accounting processes within the state-wide tax management system.</li>
+                        <li>Worked alongside customers across technical and business teams to translate complex requirements into scalable solutions, presenting technical designs and driving product decisions in demo, definition, and development meetings.</li>
+                        <li>Demonstrated ability to thrive in a high-pressure, mission-critical environment, consistently meeting tight deadlines while working directly with clients to deliver tested and scalable solutions.</li>
+                        <li>Initiated and led a mentorship program for 32 engineers, showcasing leadership, team-building capabilities, and a proactive mindset necessary for an early-stage company.</li>
                     </ul>
                 </div>
 
                 <hr class="experience-separator" />
 
                 <div class="experience-item">
-                    <h4>Software Developer</h4>
+                    <h4>Full Stack Development</h4>
                     <h5>Levi, Ray & Shoup (LRS) • 2020 – 2023</h5>
-                    <h6>C & TypeScript Full Stack Development</h6>
+                    <h6>C# & TypeScript Full Stack Development</h6>
                     <ul>
-                        <li>Developed and maintained enterprise document management and output solutions for Fortune 500 clients.</li>
-                        <li>Built custom integrations and automation workflows to streamline document processing and distribution.</li>
-                        <li>Collaborated with cross-functional teams to deliver scalable software solutions meeting client requirements.</li>
-                        <li>Provided technical support and troubleshooting for production systems, ensuring high availability and performance.</li>
+                        <li>Development for multiple products within LRS's product suite. The core product was set up as a distributed system with three services handling Model View and Controller functionalities individually. Development required network connections (message generation, formatting TCP/IP interfaces).</li>
+                        <li>Gitlab CI/CD pipeline for the LRS suite of products.</li>
+                        <li>Implemented REST APIs and full-stack solutions using C#, Python, and TypeScript</li>
+                        <li>Created Langer, an in-house development tool for language decode management for the LRS suite of products</li>
+                        <li>Agile Scrum development methodology.</li>
                     </ul>
                 </div>
             </section>
@@ -94,12 +100,15 @@
             <section>
                 <h3>Key Projects</h3>
                 <ul class="project-list">
-                    <li><strong>ONNX GenAI Agent Framework</strong> (Python, C++, ONNX Runtime) — built internal framework for deploying and running Onnxruntime GenAI models; This platform is designed to allow our field developer to create customer agent for our customers.</li>
-                    <li><strong>Mentorship Program</strong> — Led a mentorship program for 32 engineers, demonstrating leadership and team-building capabilities. This program was then adopted by the company and expanded as a company-wide initiative.</li>
-                    <li><strong>Backend Infrastructure</strong> (Go, PostgreSQL) — designed and built entire backend infrastructure using Go and PostgreSQL. Implemented robust database schema design, RESTful API endpoints, and real-time data processing capabilities</li>
-                    <li><strong>Quadcopter Flight Controller</strong> (Arduino, C++) — Developed flight controller software for custom-built quadcopter using Arduino, demonstrating expertise in embedded systems and control theory</li>
+                    <li><strong>ONNX Runtime GenAI LLM Platform</strong> — Architected and built enterprise-scale platform for deploying and managing open-source large language models using ONNX Runtime GenAI. Designed service architecture supporting internal system tool calling and external Model Context Protocol (MCP) integration, enabling seamless agent workflows with configurable granularity for audit logging and metadata tracking across all LLM queries.</li>
+                    <li><strong>Human-in-the-Loop Agent Framework</strong> — Developed rapid development framework for creating AI agents and prompts to automate business processes with human oversight. Built visual development tools enabling teams to quickly prototype, iterate, and deploy agentic automation solutions integrated into enterprise workflows.</li>
+                    <li><strong>GPU-Accelerated Inference Infrastructure</strong> — Managed and optimized GPU server infrastructure supporting 12 NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs across demo and corporate test environments. Designed deployment architecture for model versioning and variation management, enabling seamless model updates and A/B testing capabilities.</li>
+                    <li><strong>Chatterbox TTS Platform</strong> — Built production-ready text-to-speech platform using ONNX Runtime to deploy Chatterbox-Text-To-Speech-Multilingual one-shot models. Ported official Chatterbox TTS Python library to C# for native integration, enabling real-time multilingual speech synthesis within enterprise COTS application.</li>
+                    <li><strong>IDOR Financial Subsystem Upgrade</strong> — Led mission-critical financial subsystem upgrade for Illinois Department of Revenue's state-wide tax management system. Architected and implemented payment processing and revenue accounting workflows, translating complex government requirements into scalable distributed system solutions while working directly with technical and business stakeholders.</li>
+                    <li><strong>Engineering Mentorship Program</strong> — Initiated and led mentorship program for 32 engineers, establishing best practices for distributed systems design, service architecture, and cross-functional collaboration. Created structured learning paths and knowledge-sharing frameworks to accelerate team growth and technical excellence.</li>
                 </ul>
             </section>
+
 
             <section>
                 <h3>Education</h3>
@@ -113,8 +122,66 @@
                         <li>Completed Independent Study in Neural Network Design</li>
                         <li>Accelerated completion: 4-year degree in 3 years</li>
                         <li>Played on the ISU Lacrosse Team</li>
+                        <li>Java focused coursework, throughout degree.</li>
                     </ul>
                 </div>
+            </section>
+
+            <section>
+                <h3>Personal Projects</h3>
+                <ul class="project-list">
+                    <li><strong>Uber-Like Mobile Application</strong> — Developed web app and postgres database for Uber-like independent transportation cargo service. Developed web app with node.js and react, server with go and database with supabase postgres container image. Running the server and webapp with containers on a Dokploy VPS instance. Demo Web App (transportdemo.optasoften.services/login) and Landing Page (Optasoftware.com)</li>
+                    <li><strong>Quadcopter Flight Controller</strong> — Developed C++ embedded systems software for custom-built quadcopter using Arduino, demonstrating expertise in real-time systems, control theory, and performance optimization.</li>
+                </ul>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Cover Letter Content for Chainguard Application -->
+    <div id="cover-letter-content" style="display: none;">
+        <div class="resume-container container">
+            <header class="text-center">
+                <h1 class="mb-2">Conley Price</h1>
+                <!-- add sub heading for the position the cover letter is for "ommercial Sales Engineer - Central Position" -->
+                <h2>Commercial Sales Engineer - Central Position</h2>
+            </header>
+
+            <section style="margin-top: 2rem;">
+
+                <p>With over four years of experience translating complex technical requirements into scalable solutions and a proven track record of building trusted relationships with customers, I am excited about the opportunity to help startups and midmarket clients secure their software supply chains with Chainguard's innovative platform.</p>
+
+                <h4>Bridging Technical Expertise with Customer Success</h4>
+
+                <p>During my tenure as a Software Engineer Consultant at Fast Enterprises, I worked alongside customers across technical and business teams to translate complex requirements into scalable solutions for the Illinois Department of Revenue's state-wide tax management system. In this role, I regularly presented technical designs and drove product decisions in demo, definition, and development meetings—directly paralleling the collaborative nature of sales engineering. Leading the financial subsystem upgrade taught me to navigate high-pressure, mission-critical environments while working directly with clients to deliver tested and scalable solutions that met both their business objectives and technical constraints.</p>
+
+                <h4>Technical Foundation in Modern Infrastructure</h4>
+
+                <p>My technical background provides the foundation needed to be an effective advocate for Chainguard's solutions. In my current role as GenAI/ML Software Developer at Fast Enterprises, I architected and deployed the ONNX Runtime GenAI LLM Platform—an enterprise-scale platform supporting internal tool calling and external Model Context Protocol integration with configurable audit logging and metadata tracking. I manage GPU-accelerated infrastructure supporting 12 NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs across demo and corporate test environments, giving me hands-on experience with deployment architecture, model versioning, and infrastructure management that directly translates to understanding customer deployment challenges.</p>
+
+                <p>Through my personal projects, I've gained practical experience with container technologies. I developed a web application for an independent transportation cargo service, deploying it with containers on a Dokploy VPS instance using a Go server, Node.js/React webapp, and Supabase Postgres container image. Additionally, during my time at Levi, Ray & Shoup, I worked extensively with distributed systems, implementing CI/CD pipelines and REST APIs—experience that provides a strong foundation for discussing container security and cloud-native architectures with technical decision-makers.</p>
+
+                <h4>Leadership and Communication</h4>
+
+                <p>A critical aspect of sales engineering is the ability to educate and enable customers. At Fast Enterprises, I initiated and led a mentorship program for 32 engineers, establishing best practices for distributed systems design, service architecture, and cross-functional collaboration. This experience directly prepared me for the trusted advisor role, as I created structured learning paths and knowledge-sharing frameworks to accelerate technical understanding—skills that translate seamlessly to helping customers understand and implement security solutions.</p>
+
+                <p>My communication and team-building skills were foundationally shaped by playing sports throughout my childhood and continuing through my time on the ISU Lacrosse Team. Competitive team sports taught me how to communicate effectively under pressure, adapt to different team dynamics, and work collaboratively toward shared goals—skills that remain essential in my professional work and that I continue to develop through ongoing athletic pursuits.</p>
+
+                <p>Currently, I provide comprehensive documentation for the LLM service and agentic framework that forward deployed engineers rely on to implement features. This emphasis on clear technical communication demonstrates my ability to translate complex technical concepts into actionable guidance—a core competency for engaging with technical decision-makers and security teams.</p>
+                
+                <h4>Commitment to Continuous Learning</h4>
+
+                <p>My commitment to continuous learning is demonstrated through my career progression—from Software Engineer Consultant to GenAI/ML Software Developer—and my personal projects, where I've taught myself Go and modern containerization practices. While I bring strong technical expertise and customer-facing experience, I recognize that mastering sales methodologies like MEDDPICC and deepening my knowledge of cloud security best practices will be essential to excel in this role. I am excited about the opportunity to develop these skills while contributing my technical depth and customer relationship experience to Chainguard's success.</p>
+
+                <!-- Final section add additional spacing -->
+                <div style="margin-bottom: 2rem;"></div>
+
+                <p>I am eager to bring my technical expertise, customer collaboration experience, and commitment to continuous learning to Chainguard's Commercial Sales Engineering team. I believe every employee at a company is a vector that guides the company's trajectory, and I promise to be a positive vector for the Chainguard team! I would welcome the opportunity to discuss how my background in translating complex technical requirements into customer success can contribute to Chainguard's growth in the startup and midmarket segments.</p>
+
+                <p>Thank you for considering my application. I look forward to the opportunity to speak with you.</p>
+
+                <p style="margin-top: 2rem;">Sincerely,<br>
+                Conley Price</p>
             </section>
         </div>
     </div>
